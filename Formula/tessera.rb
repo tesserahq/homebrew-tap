@@ -1,24 +1,24 @@
 class Tessera < Formula
   desc "Command-line access to Tessera services for humans and agents"
   homepage "https://github.com/tesserahq/tessera-cli"
-  version "0.1.0-beta.1"
+  version "0.1.0-beta.2"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.1/tessera_0.1.0-beta.1_darwin_arm64.tar.gz"
-      sha256 "ac87d22d060750cdf573ea559a8b43d6c52b81ef0692c17cc5660c09e5c73b98"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_darwin_arm64.tar.gz"
+      sha256 "612595c1b4c474c80ea30c31e5f0e5b54e7c6c445455b67fd81fa399821d643b"
     else
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.1/tessera_0.1.0-beta.1_darwin_amd64.tar.gz"
-      sha256 "adbadf79b8bff96b4876c7aee393c311e8cc831adee722ff7914e51ed19faf8c"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_darwin_amd64.tar.gz"
+      sha256 "e34f332836ccdcfb413ba593e21c3b9e270c9c167638388b6b044b0a790a8353"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.1/tessera_0.1.0-beta.1_linux_arm64.tar.gz"
-      sha256 "700613605d5f5cfe302b9e71056f6dfb973d8852db3d8a1de7f08c3ef3f4354a"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_linux_arm64.tar.gz"
+      sha256 "dcde089bc67e993facbd518fe4244306c9f18875bd509c5fd520f94130f1f2e5"
     else
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.1/tessera_0.1.0-beta.1_linux_amd64.tar.gz"
-      sha256 "8a4fec3f3a2758a63c32f383364383c55b5c353545ec7cb6154261bca2ae7cb0"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_linux_amd64.tar.gz"
+      sha256 "c4ac6f3b55ab85f1e0e558dbea12f0f1beda79388b148c01b8962e86d37280ac"
     end
   end
 
