@@ -1,24 +1,24 @@
 class Tessera < Formula
   desc "Command-line access to Tessera services for humans and agents"
   homepage "https://github.com/tesserahq/tessera-cli"
-  version "0.1.0-beta.2"
+  version "0.1.0-beta.3"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_darwin_arm64.tar.gz"
-      sha256 "612595c1b4c474c80ea30c31e5f0e5b54e7c6c445455b67fd81fa399821d643b"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.3/tessera_0.1.0-beta.3_darwin_arm64.tar.gz"
+      sha256 "3237f4814165f3feb92930936d564d68a22af87eb1108c0e166513907e438f4f"
     else
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_darwin_amd64.tar.gz"
-      sha256 "e34f332836ccdcfb413ba593e21c3b9e270c9c167638388b6b044b0a790a8353"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.3/tessera_0.1.0-beta.3_darwin_amd64.tar.gz"
+      sha256 "a0d6ab8f3b0df17e81c181fc01f48c5cf9aac76b43e72b75884b5b8bb7009925"
     end
   end
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_linux_arm64.tar.gz"
-      sha256 "dcde089bc67e993facbd518fe4244306c9f18875bd509c5fd520f94130f1f2e5"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.3/tessera_0.1.0-beta.3_linux_arm64.tar.gz"
+      sha256 "cb9dfddd226a0d9d42590887003c73a067e4f41c6cfce641dc9fa7f58a2e4a6c"
     else
-      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.2/tessera_0.1.0-beta.2_linux_amd64.tar.gz"
-      sha256 "c4ac6f3b55ab85f1e0e558dbea12f0f1beda79388b148c01b8962e86d37280ac"
+      url "https://github.com/tesserahq/tessera-cli/releases/download/v0.1.0-beta.3/tessera_0.1.0-beta.3_linux_amd64.tar.gz"
+      sha256 "9d79ec8e8d4ce6dee951bd68026e4ee8d5d21472edfcd5d125dea660c4346728"
     end
   end
 
@@ -26,6 +26,15 @@ class Tessera < Formula
     bin.install "tessera"
     pkgshare.install "skills"
     doc.install "README.md"
+  end
+
+  def caveats
+    <<~EOS
+      Install or refresh the bundled agent skill after each upgrade:
+        tessera skills install --target claude
+        tessera skills install --target codex
+      Check what is installed with: tessera skills status
+    EOS
   end
 
   test do
